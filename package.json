@@ -1,0 +1,33 @@
+{
+  "name": "ai-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Global bridge between Codex CLI and Claude Code with mediator and auto modes.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nnfct/ai-bridge.git"
+  },
+  "homepage": "https://github.com/nnfct/ai-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/nnfct/ai-bridge/issues"
+  },
+  "keywords": [
+    "codex",
+    "claude",
+    "cli",
+    "bridge"
+  ],
+  "bin": {
+    "ai-bridge": "./bin/ai-bridge.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "doctor": "node ./bin/ai-bridge.js doctor",
+    "test": "node --test",
+    "dry-run:auto": "node ./bin/ai-bridge.js auto --task \"Compare Node and Bun for CLI tools.\" --max-turns 4 --dry-run",
+    "dry-run:mediator": "node ./bin/ai-bridge.js mediator --task \"Review this bridge plan.\" --dry-run --decision-script approve,halt"
+  }
+}
